@@ -1,3 +1,4 @@
+import 'package:e_commerce_app/pages/intro_page.dart';
 import 'package:flutter/material.dart';
 
 Future<void> main() async {
@@ -14,6 +15,9 @@ class MyApp extends StatefulWidget {
 class MyAppState extends State<MyApp> {
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: Scaffold());
+    return const MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: IntroPage(),
+    );
   }
 }
