@@ -17,6 +17,7 @@ class MyBottomNavBar extends StatelessWidget {
         onTabChange: onTabChange,
         tabBackgroundColor: Colors.grey.shade100,
         mainAxisAlignment: MainAxisAlignment.center,
+        gap: 8,
         tabs: [
           GButton(icon: Icons.home, text: 'Home'),
           GButton(icon: Icons.shopping_bag_rounded, text: 'Cart'),
